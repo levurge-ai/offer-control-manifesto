@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.2.1 (beta), 2026-11-30
+
+- The version is now printed on the title page ("Version 0.2.1 (beta) · November 2026"), in every page footer ("v0.2.1 · <page>"), and in the PDF's Subject field.
+- Fixed addresses per version: manifesto.offercontrol.ai/v<version>/.
+- No change to the text.
+
 ## v0.2.0 (beta), 2026-11-30
 
 - Retitled to **The Offer Control™ Manifesto** (title page + PDF metadata). Section 1 is still headed "The Offer Control™ Standard": the standard the manifesto introduces.

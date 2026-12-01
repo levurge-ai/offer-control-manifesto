@@ -1,6 +1,6 @@
 # The Offer Control™ Manifesto
 
-**Current version: v0.2.0 (beta), 2026-11-30**
+**Current version: v0.2.1 (beta), 2026-11-30**
 Read it: https://manifesto.offercontrol.ai/
 
 By Josh Levurge · Offers and Systems™
@@ -11,7 +11,8 @@ This repository is the version history of *The Offer Control™ Manifesto*. Ever
 
 | Version | Date | Title | File | SHA-256 |
 |---|---|---|---|---|
-| **v0.2.0** (current) | 2026-11-30 | The Offer Control™ Manifesto | `The-Offer-Control-Manifesto.pdf` | `c5c13631993c0213009b8cfb5bbe47ef96437dea450a2be34f2c23316bc97d10` |
+| **v0.2.1** (current) | 2026-11-30 | The Offer Control™ Manifesto | `The-Offer-Control-Manifesto.pdf` | `6edc415369781e3b25572b210767fa0794a92a68aa0cc13020e57c29779d8074` |
+| v0.2.0 | 2026-11-30 | The Offer Control™ Manifesto | `The-Offer-Control-Manifesto.pdf` (tag v0.2.0) | `c5c13631993c0213009b8cfb5bbe47ef96437dea450a2be34f2c23316bc97d10` |
 | v0.1.0 | 2026-11-30 | The Offer Control™ Standard | `The-Offer-Control-Standard.pdf` (tag v0.1.0) | `a87d14be95cdd94c198fcecb3c3d7646fd4bcbd554c8e22db35a0156dec8a78b` |
 
 Full notes: [CHANGELOG.md](CHANGELOG.md).
@@ -32,6 +33,8 @@ Everything before `1.0.0` is **beta**.
 - `VERSION`: the current version number.
 - `source/`: the HTML the PDF is printed from, the render script, and the fonts (CMU Serif).
 - Older editions are in the git tags (`git checkout v0.1.0`).
+
+Every published version is also online at a fixed address that never changes: `https://manifesto.offercontrol.ai/v<version>/The-Offer-Control-Manifesto.pdf` (v0.1.0: `…/v0.1.0/The-Offer-Control-Standard.pdf`). The version is printed on the title page, in every page footer, and in the PDF's Subject field.
 
 ## Verify a copy
 
